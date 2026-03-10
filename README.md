@@ -1,0 +1,1 @@
+# django_hit237_2026_week2_practicals
